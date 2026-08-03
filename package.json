@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "wdio": "wdio run configs/wdio.conf.ts"
+    "wdio": "wdio run configs/wdio.conf.ts",
+    "test:buttons": "wdio run configs/wdio.conf.ts --suite buttons",
+    "test:inputs": "wdio run configs/wdio.conf.ts --suite inputs"
   },
   "keywords": [],
   "author": "",

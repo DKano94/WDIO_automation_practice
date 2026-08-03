@@ -25,6 +25,16 @@ export const config: WebdriverIO.Config = {
     specs: [
        './../test/**/*.test.js'
     ],
+
+    suites: {
+        buttons:[ 
+            './../test/buttons/**/*.test.js'
+        ],
+        inputs:[
+            './../test/input_fields/**/*.test.js'
+        ]
+    },  
+
     // Patterns to exclude.
     exclude: [
         // 'path/to/excluded/files'
@@ -132,7 +142,7 @@ export const config: WebdriverIO.Config = {
      reporters: [
         'spec',
         ['allure', {
-            outputDir: './Practices/configs/reports/allure-results',
+            outputDir: './configs/reports/allure-results',
             disableWebdriverStepsReporting: false,
             disableWebdriverScreenshotsReporting: false,
         }],
